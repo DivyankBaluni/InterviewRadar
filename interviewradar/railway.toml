@@ -1,0 +1,17 @@
+[build]
+  builder = "nixpacks"
+
+[deploy]
+  startCommand = "node backend/src/index.js"
+  restartPolicyType = "on_failure"
+  restartPolicyMaxRetries = 5
+
+[[services]]
+  name = "interviewradar-api"
+  source = "."
+  startCommand = "node backend/src/index.js"
+
+[[services]]
+  name = "interviewradar-worker"
+  source = "."
+  startCommand = "node workers/index.js"

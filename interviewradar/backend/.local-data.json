@@ -1,0 +1,919 @@
+{
+  "users": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "email": "demo@interviewradar.dev",
+      "password_hash": "0ead2060b65992dca4769af601a1b3a35ef38cfad2c2c465bb160ea764157c5d",
+      "display_name": "Demo Candidate",
+      "target_role": "SDE-2",
+      "target_domain": "Backend",
+      "target_company": "Google",
+      "difficulty": "Mid",
+      "streak": 1,
+      "last_active_at": "2026-12-04T16:42:27.212Z",
+      "created_at": "2026-12-04T16:42:27.001Z",
+      "user_metadata": {
+        "role": "user"
+      },
+      "updated_at": "2026-12-04T16:42:27.217Z"
+    },
+    {
+      "id": "eaac798e-15d6-42e2-aee1-9ba96be7a46d",
+      "email": "e2e_20261204_1708@interviewradar.dev",
+      "password_hash": "7e6e0c3079a08c5cc6036789b57e951f65f82383913ba1a49ae992544f1b4b6e",
+      "display_name": "E2E Tester",
+      "target_role": "SDE-2",
+      "target_domain": "Backend",
+      "target_company": "Google",
+      "difficulty": "Mid",
+      "streak": 0,
+      "last_active_at": "2026-12-04T17:13:01.385Z",
+      "created_at": "2026-12-04T17:09:24.809Z",
+      "user_metadata": {
+        "role": "user"
+      },
+      "updated_at": "2026-12-04T17:13:01.399Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "a2fbc65b-6951-44f9-90e2-bc5928b555be",
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "role": "SDE-2",
+      "domain": "Backend",
+      "company": "Google",
+      "difficulty": "Mid",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Given an array of integers and a target sum, return indices of all unique pairs summing to target. What are the time and space complexities?",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Compare hash map O(n) time / O(n) space against sorting + two pointers.",
+          "freshness_score": 95
+        },
+        {
+          "id": "q2",
+          "text": "Implement an LRU Cache with O(1) average time complexity for both get(key) and put(key, value) operations.",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Pair a hash map with a doubly linked list to track recency in O(1).",
+          "freshness_score": 93
+        },
+        {
+          "id": "q3",
+          "text": "Design a scalable Backend service at Google (e.g., distributed rate limiter or URL shortener) handling 100k+ requests/sec.",
+          "category": "System Design",
+          "difficulty": "Medium",
+          "hint": "Clarify requirements, estimate QPS/storage, and discuss partitioning, caching, and failure modes.",
+          "freshness_score": 91
+        },
+        {
+          "id": "q4",
+          "text": "How would you design a real-time notification and activity feed pipeline for a Backend platform at Google?",
+          "category": "System Design",
+          "difficulty": "Hard",
+          "hint": "Contrast fan-out on write vs fan-out on read and explain backpressure handling.",
+          "freshness_score": 89
+        },
+        {
+          "id": "q5",
+          "text": "Tell me about a time you disagreed with a technical decision on your team. How did you resolve it?",
+          "category": "Behavioral",
+          "difficulty": "Medium",
+          "hint": "Use STAR: focus on trade-offs, benchmarks/evidence, and team alignment.",
+          "freshness_score": 87
+        },
+        {
+          "id": "q6",
+          "text": "Write a SQL query to identify users who placed orders in at least 3 consecutive months.",
+          "category": "SQL",
+          "difficulty": "Medium",
+          "hint": "Use DENSE_RANK() or LAG() over distinct user-month pairs.",
+          "freshness_score": 85
+        }
+      ],
+      "started_at": "2026-12-04T16:42:27.056Z",
+      "completed_at": "2026-12-04T16:42:27.212Z",
+      "overall_score": 75,
+      "transcript_url": null
+    },
+    {
+      "id": "23e54fca-8e3e-4c63-a6d5-b072b051a896",
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "role": "SDE-2",
+      "domain": "Backend",
+      "company": null,
+      "difficulty": "Mid",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Given an array of integers and a target sum, return indices of all unique pairs summing to target. What are the time and space complexities?",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Compare hash map O(n) time / O(n) space against sorting + two pointers.",
+          "freshness_score": 95
+        },
+        {
+          "id": "q2",
+          "text": "Implement an LRU Cache with O(1) average time complexity for both get(key) and put(key, value) operations.",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Pair a hash map with a doubly linked list to track recency in O(1).",
+          "freshness_score": 93
+        },
+        {
+          "id": "q3",
+          "text": "Design a scalable Backend service (e.g., distributed rate limiter or URL shortener) handling 100k+ requests/sec.",
+          "category": "System Design",
+          "difficulty": "Medium",
+          "hint": "Clarify requirements, estimate QPS/storage, and discuss partitioning, caching, and failure modes.",
+          "freshness_score": 91
+        },
+        {
+          "id": "q4",
+          "text": "How would you design a real-time notification and activity feed pipeline for a Backend platform?",
+          "category": "System Design",
+          "difficulty": "Hard",
+          "hint": "Contrast fan-out on write vs fan-out on read and explain backpressure handling.",
+          "freshness_score": 89
+        },
+        {
+          "id": "q5",
+          "text": "Tell me about a time you disagreed with a technical decision on your team. How did you resolve it?",
+          "category": "Behavioral",
+          "difficulty": "Medium",
+          "hint": "Use STAR: focus on trade-offs, benchmarks/evidence, and team alignment.",
+          "freshness_score": 87
+        },
+        {
+          "id": "q6",
+          "text": "Write a SQL query to identify users who placed orders in at least 3 consecutive months.",
+          "category": "SQL",
+          "difficulty": "Medium",
+          "hint": "Use DENSE_RANK() or LAG() over distinct user-month pairs.",
+          "freshness_score": 85
+        }
+      ],
+      "started_at": "2026-12-04T16:51:17.425Z",
+      "completed_at": null,
+      "overall_score": null,
+      "transcript_url": null
+    },
+    {
+      "id": "53918ada-90fc-473b-b20c-4642346ffc96",
+      "user_id": "eaac798e-15d6-42e2-aee1-9ba96be7a46d",
+      "role": "SDE-2",
+      "domain": "Backend",
+      "company": "Google",
+      "difficulty": "Mid",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Given an array of integers and a target sum, return indices of all unique pairs summing to target. What are the time and space complexities?",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Compare hash map O(n) time / O(n) space against sorting + two pointers.",
+          "freshness_score": 95
+        },
+        {
+          "id": "q2",
+          "text": "Implement an LRU Cache with O(1) average time complexity for both get(key) and put(key, value) operations.",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Pair a hash map with a doubly linked list to track recency in O(1).",
+          "freshness_score": 93
+        },
+        {
+          "id": "q3",
+          "text": "Design a scalable Backend service at Google (e.g., distributed rate limiter or URL shortener) handling 100k+ requests/sec.",
+          "category": "System Design",
+          "difficulty": "Medium",
+          "hint": "Clarify requirements, estimate QPS/storage, and discuss partitioning, caching, and failure modes.",
+          "freshness_score": 91
+        },
+        {
+          "id": "q4",
+          "text": "How would you design a real-time notification and activity feed pipeline for a Backend platform at Google?",
+          "category": "System Design",
+          "difficulty": "Hard",
+          "hint": "Contrast fan-out on write vs fan-out on read and explain backpressure handling.",
+          "freshness_score": 89
+        },
+        {
+          "id": "q5",
+          "text": "Tell me about a time you disagreed with a technical decision on your team. How did you resolve it?",
+          "category": "Behavioral",
+          "difficulty": "Medium",
+          "hint": "Use STAR: focus on trade-offs, benchmarks/evidence, and team alignment.",
+          "freshness_score": 87
+        },
+        {
+          "id": "q6",
+          "text": "Write a SQL query to identify users who placed orders in at least 3 consecutive months.",
+          "category": "SQL",
+          "difficulty": "Medium",
+          "hint": "Use DENSE_RANK() or LAG() over distinct user-month pairs.",
+          "freshness_score": 85
+        }
+      ],
+      "started_at": "2026-12-04T17:10:11.436Z",
+      "completed_at": "2026-12-04T17:13:01.385Z",
+      "overall_score": 80,
+      "transcript_url": null
+    },
+    {
+      "id": "6359c865-3917-4130-8874-d03481ae2e7d",
+      "user_id": "eaac798e-15d6-42e2-aee1-9ba96be7a46d",
+      "role": "DS",
+      "domain": "ML Engineering",
+      "company": null,
+      "difficulty": "Entry",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "How would you design and evaluate a real-time ML Engineering prediction model under strict latency and class-imbalance constraints?",
+          "category": "ML",
+          "difficulty": "Easy",
+          "hint": "Discuss PR-AUC vs ROC-AUC, online feature freshness, and calibration.",
+          "freshness_score": 95
+        },
+        {
+          "id": "q2",
+          "text": "Write a SQL query to find the top 3 highest-revenue products per region over the last 30 days.",
+          "category": "SQL",
+          "difficulty": "Easy",
+          "hint": "Aggregate revenue in a CTE and rank with DENSE_RANK() OVER (PARTITION BY region ...).",
+          "freshness_score": 93
+        },
+        {
+          "id": "q3",
+          "text": "Given a stream of floating-point numbers, design a data structure to return the running median in O(log n) per insertion.",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Maintain a max-heap for the lower half and a min-heap for the upper half.",
+          "freshness_score": 91
+        },
+        {
+          "id": "q4",
+          "text": "Explain the bias-variance tradeoff and how you diagnose data drift vs concept drift in production.",
+          "category": "ML",
+          "difficulty": "Hard",
+          "hint": "Compare feature distribution shifts (PSI/KL) against label/residual degradation.",
+          "freshness_score": 89
+        },
+        {
+          "id": "q5",
+          "text": "Tell me about a time a model performed great offline but failed in an online A/B test. How did you debug it?",
+          "category": "Behavioral",
+          "difficulty": "Medium",
+          "hint": "Check training-serving skew, leakage, and proxy metric misalignment.",
+          "freshness_score": 87
+        },
+        {
+          "id": "q6",
+          "text": "Design a feature store supporting both batch training and low-latency online inference for ML Engineering.",
+          "category": "System Design",
+          "difficulty": "Medium",
+          "hint": "Explain offline/online parity, point-in-time joins, and TTL/caching.",
+          "freshness_score": 85
+        }
+      ],
+      "started_at": "2026-12-05T09:42:59.664Z",
+      "completed_at": null,
+      "overall_score": null,
+      "transcript_url": null
+    },
+    {
+      "id": "54066d3c-8900-409c-8bec-db1ae8c5f51c",
+      "user_id": "eaac798e-15d6-42e2-aee1-9ba96be7a46d",
+      "role": "DS",
+      "domain": "ML Engineering",
+      "company": "Netflix",
+      "difficulty": "Entry",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "How would you design and evaluate a real-time ML Engineering prediction model at Netflix under strict latency and class-imbalance constraints?",
+          "category": "ML",
+          "difficulty": "Easy",
+          "hint": "Discuss PR-AUC vs ROC-AUC, online feature freshness, and calibration.",
+          "freshness_score": 95
+        },
+        {
+          "id": "q2",
+          "text": "Write a SQL query to find the top 3 highest-revenue products per region over the last 30 days.",
+          "category": "SQL",
+          "difficulty": "Easy",
+          "hint": "Aggregate revenue in a CTE and rank with DENSE_RANK() OVER (PARTITION BY region ...).",
+          "freshness_score": 93
+        },
+        {
+          "id": "q3",
+          "text": "Given a stream of floating-point numbers, design a data structure to return the running median in O(log n) per insertion.",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Maintain a max-heap for the lower half and a min-heap for the upper half.",
+          "freshness_score": 91
+        },
+        {
+          "id": "q4",
+          "text": "Explain the bias-variance tradeoff and how you diagnose data drift vs concept drift in production.",
+          "category": "ML",
+          "difficulty": "Hard",
+          "hint": "Compare feature distribution shifts (PSI/KL) against label/residual degradation.",
+          "freshness_score": 89
+        },
+        {
+          "id": "q5",
+          "text": "Tell me about a time a model performed great offline but failed in an online A/B test. How did you debug it?",
+          "category": "Behavioral",
+          "difficulty": "Medium",
+          "hint": "Check training-serving skew, leakage, and proxy metric misalignment.",
+          "freshness_score": 87
+        },
+        {
+          "id": "q6",
+          "text": "Design a feature store supporting both batch training and low-latency online inference for ML Engineering at Netflix.",
+          "category": "System Design",
+          "difficulty": "Medium",
+          "hint": "Explain offline/online parity, point-in-time joins, and TTL/caching.",
+          "freshness_score": 85
+        }
+      ],
+      "started_at": "2026-12-05T09:43:22.588Z",
+      "completed_at": null,
+      "overall_score": null,
+      "transcript_url": null
+    },
+    {
+      "id": "7cce1440-0e65-4900-abee-2a1b439699ba",
+      "user_id": "eaac798e-15d6-42e2-aee1-9ba96be7a46d",
+      "role": "DS",
+      "domain": "Analytics",
+      "company": "Netflix",
+      "difficulty": "Entry",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "How would you design and evaluate a real-time Analytics prediction model at Netflix under strict latency and class-imbalance constraints?",
+          "category": "ML",
+          "difficulty": "Easy",
+          "hint": "Discuss PR-AUC vs ROC-AUC, online feature freshness, and calibration.",
+          "freshness_score": 95
+        },
+        {
+          "id": "q2",
+          "text": "Write a SQL query to find the top 3 highest-revenue products per region over the last 30 days.",
+          "category": "SQL",
+          "difficulty": "Easy",
+          "hint": "Aggregate revenue in a CTE and rank with DENSE_RANK() OVER (PARTITION BY region ...).",
+          "freshness_score": 93
+        },
+        {
+          "id": "q3",
+          "text": "Given a stream of floating-point numbers, design a data structure to return the running median in O(log n) per insertion.",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Maintain a max-heap for the lower half and a min-heap for the upper half.",
+          "freshness_score": 91
+        },
+        {
+          "id": "q4",
+          "text": "Explain the bias-variance tradeoff and how you diagnose data drift vs concept drift in production.",
+          "category": "ML",
+          "difficulty": "Hard",
+          "hint": "Compare feature distribution shifts (PSI/KL) against label/residual degradation.",
+          "freshness_score": 89
+        },
+        {
+          "id": "q5",
+          "text": "Tell me about a time a model performed great offline but failed in an online A/B test. How did you debug it?",
+          "category": "Behavioral",
+          "difficulty": "Medium",
+          "hint": "Check training-serving skew, leakage, and proxy metric misalignment.",
+          "freshness_score": 87
+        },
+        {
+          "id": "q6",
+          "text": "Design a feature store supporting both batch training and low-latency online inference for Analytics at Netflix.",
+          "category": "System Design",
+          "difficulty": "Medium",
+          "hint": "Explain offline/online parity, point-in-time joins, and TTL/caching.",
+          "freshness_score": 85
+        }
+      ],
+      "started_at": "2026-12-05T09:43:29.173Z",
+      "completed_at": null,
+      "overall_score": null,
+      "transcript_url": null
+    },
+    {
+      "id": "f5917faf-7b94-448e-b309-ad68b6b05004",
+      "user_id": "eaac798e-15d6-42e2-aee1-9ba96be7a46d",
+      "role": "SDE",
+      "domain": "Frontend",
+      "company": null,
+      "difficulty": "Entry",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Given an array of integers and a target sum, return indices of all unique pairs summing to target. What are the time and space complexities?",
+          "category": "DSA",
+          "difficulty": "Easy",
+          "hint": "Compare hash map O(n) time / O(n) space against sorting + two pointers.",
+          "freshness_score": 95
+        },
+        {
+          "id": "q2",
+          "text": "Implement an LRU Cache with O(1) average time complexity for both get(key) and put(key, value) operations.",
+          "category": "DSA",
+          "difficulty": "Medium",
+          "hint": "Pair a hash map with a doubly linked list to track recency in O(1).",
+          "freshness_score": 93
+        },
+        {
+          "id": "q3",
+          "text": "Design a scalable Frontend service (e.g., distributed rate limiter or URL shortener) handling 100k+ requests/sec.",
+          "category": "System Design",
+          "difficulty": "Easy",
+          "hint": "Clarify requirements, estimate QPS/storage, and discuss partitioning, caching, and failure modes.",
+          "freshness_score": 91
+        },
+        {
+          "id": "q4",
+          "text": "How would you design a real-time notification and activity feed pipeline for a Frontend platform?",
+          "category": "System Design",
+          "difficulty": "Medium",
+          "hint": "Contrast fan-out on write vs fan-out on read and explain backpressure handling.",
+          "freshness_score": 89
+        },
+        {
+          "id": "q5",
+          "text": "Tell me about a time you disagreed with a technical decision on your team. How did you resolve it?",
+          "category": "Behavioral",
+          "difficulty": "Medium",
+          "hint": "Use STAR: focus on trade-offs, benchmarks/evidence, and team alignment.",
+          "freshness_score": 87
+        },
+        {
+          "id": "q6",
+          "text": "Write a SQL query to identify users who placed orders in at least 3 consecutive months.",
+          "category": "SQL",
+          "difficulty": "Medium",
+          "hint": "Use DENSE_RANK() or LAG() over distinct user-month pairs.",
+          "freshness_score": 85
+        }
+      ],
+      "started_at": "2026-12-05T09:43:41.816Z",
+      "completed_at": null,
+      "overall_score": null,
+      "transcript_url": null
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "aa1ced78-ecf9-4cac-a424-409364d15288",
+      "session_id": "a2fbc65b-6951-44f9-90e2-bc5928b555be",
+      "question_id": null,
+      "question_text": "Given an array of integers and a target sum, return indices of all unique pairs summing to target. What are the time and space complexities?",
+      "question_category": "DSA",
+      "question_difficulty": "Medium",
+      "user_answer": "First, I would analyze the requirements and trade-offs, handle edge cases like empty input, null values, and scale bottlenecks, and optimize time and space complexity.",
+      "score_correctness": 26,
+      "score_clarity": 19,
+      "score_edge_cases": 17,
+      "score_reasoning": 13,
+      "total": 75,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach."
+      ],
+      "follow_up": "How would your approach to \"Given an array of integers and a target sum, return indices of all uni...\" change if traffic or input size grew 100x?",
+      "feedback": "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach.",
+      "evaluated_at": "2026-12-04T16:42:27.114Z"
+    },
+    {
+      "id": "dcfe0a39-cd95-40f8-8896-49952fbebb4f",
+      "session_id": "a2fbc65b-6951-44f9-90e2-bc5928b555be",
+      "question_id": null,
+      "question_text": "Implement an LRU Cache with O(1) average time complexity for both get(key) and put(key, value) operations.",
+      "question_category": "DSA",
+      "question_difficulty": "Medium",
+      "user_answer": "First, I would analyze the requirements and trade-offs, handle edge cases like empty input, null values, and scale bottlenecks, and optimize time and space complexity.",
+      "score_correctness": 26,
+      "score_clarity": 19,
+      "score_edge_cases": 17,
+      "score_reasoning": 13,
+      "total": 75,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach."
+      ],
+      "follow_up": "How would your approach to \"Implement an LRU Cache with O(1) average time complexity for both get(...\" change if traffic or input size grew 100x?",
+      "feedback": "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach.",
+      "evaluated_at": "2026-12-04T16:42:27.134Z"
+    },
+    {
+      "id": "0bafbd4b-ee66-4235-85f5-f50972568f43",
+      "session_id": "a2fbc65b-6951-44f9-90e2-bc5928b555be",
+      "question_id": null,
+      "question_text": "Design a scalable Backend service at Google (e.g., distributed rate limiter or URL shortener) handling 100k+ requests/sec.",
+      "question_category": "System Design",
+      "question_difficulty": "Medium",
+      "user_answer": "First, I would analyze the requirements and trade-offs, handle edge cases like empty input, null values, and scale bottlenecks, and optimize time and space complexity.",
+      "score_correctness": 26,
+      "score_clarity": 19,
+      "score_edge_cases": 17,
+      "score_reasoning": 13,
+      "total": 75,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach."
+      ],
+      "follow_up": "How would your approach to \"Design a scalable Backend service at Google (e.g., distributed rate li...\" change if traffic or input size grew 100x?",
+      "feedback": "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach.",
+      "evaluated_at": "2026-12-04T16:42:27.148Z"
+    },
+    {
+      "id": "8616d1b7-dc08-4af2-ad59-da8a1d014c66",
+      "session_id": "a2fbc65b-6951-44f9-90e2-bc5928b555be",
+      "question_id": null,
+      "question_text": "How would you design a real-time notification and activity feed pipeline for a Backend platform at Google?",
+      "question_category": "System Design",
+      "question_difficulty": "Hard",
+      "user_answer": "First, I would analyze the requirements and trade-offs, handle edge cases like empty input, null values, and scale bottlenecks, and optimize time and space complexity.",
+      "score_correctness": 26,
+      "score_clarity": 19,
+      "score_edge_cases": 17,
+      "score_reasoning": 13,
+      "total": 75,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach."
+      ],
+      "follow_up": "How would your approach to \"How would you design a real-time notification and activity feed pipeli...\" change if traffic or input size grew 100x?",
+      "feedback": "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach.",
+      "evaluated_at": "2026-12-04T16:42:27.164Z"
+    },
+    {
+      "id": "3703a866-75b7-4746-9f9d-557047cb3388",
+      "session_id": "a2fbc65b-6951-44f9-90e2-bc5928b555be",
+      "question_id": null,
+      "question_text": "Tell me about a time you disagreed with a technical decision on your team. How did you resolve it?",
+      "question_category": "Behavioral",
+      "question_difficulty": "Medium",
+      "user_answer": "First, I would analyze the requirements and trade-offs, handle edge cases like empty input, null values, and scale bottlenecks, and optimize time and space complexity.",
+      "score_correctness": 26,
+      "score_clarity": 19,
+      "score_edge_cases": 17,
+      "score_reasoning": 13,
+      "total": 75,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach."
+      ],
+      "follow_up": "How would your approach to \"Tell me about a time you disagreed with a technical decision on your t...\" change if traffic or input size grew 100x?",
+      "feedback": "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach.",
+      "evaluated_at": "2026-12-04T16:42:27.179Z"
+    },
+    {
+      "id": "f345d5cd-868e-4279-852b-3a0548e02f13",
+      "session_id": "a2fbc65b-6951-44f9-90e2-bc5928b555be",
+      "question_id": null,
+      "question_text": "Write a SQL query to identify users who placed orders in at least 3 consecutive months.",
+      "question_category": "SQL",
+      "question_difficulty": "Medium",
+      "user_answer": "First, I would analyze the requirements and trade-offs, handle edge cases like empty input, null values, and scale bottlenecks, and optimize time and space complexity.",
+      "score_correctness": 26,
+      "score_clarity": 19,
+      "score_edge_cases": 17,
+      "score_reasoning": 13,
+      "total": 75,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach."
+      ],
+      "follow_up": "How would your approach to \"Write a SQL query to identify users who placed orders in at least 3 co...\" change if traffic or input size grew 100x?",
+      "feedback": "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach.",
+      "evaluated_at": "2026-12-04T16:42:27.209Z"
+    },
+    {
+      "id": "fe38364c-498e-4a50-a45e-1ce6392dfcbe",
+      "session_id": "23e54fca-8e3e-4c63-a6d5-b072b051a896",
+      "question_id": null,
+      "question_text": "Given an array of integers and a target sum, return indices of all unique pairs summing to target. What are the time and space complexities?",
+      "question_category": "DSA",
+      "question_difficulty": "Medium",
+      "user_answer": "First, I would use a hash map to store seen numbers so we can find complements in O(n) time and O(n) space, handling duplicate values and empty array edge cases.",
+      "score_correctness": 28,
+      "score_clarity": 19,
+      "score_edge_cases": 17,
+      "score_reasoning": 14,
+      "total": 78,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach."
+      ],
+      "follow_up": "How would your approach to \"Given an array of integers and a target sum, return indices of all uni...\" change if traffic or input size grew 100x?",
+      "feedback": "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach.",
+      "evaluated_at": "2026-12-04T16:52:02.429Z"
+    },
+    {
+      "id": "5240f389-8092-414d-b8e6-07071641ac53",
+      "session_id": "53918ada-90fc-473b-b20c-4642346ffc96",
+      "question_id": null,
+      "question_text": "Given an array of integers and a target sum, return indices of all unique pairs summing to target. What are the time and space complexities?",
+      "question_category": "DSA",
+      "question_difficulty": "Medium",
+      "user_answer": "First, I would use a hash map to store seen numbers so we can find complements in O(n) time and O(n) space, handling empty arrays, negative numbers, and duplicate values as edge cases.",
+      "score_correctness": 28,
+      "score_clarity": 20,
+      "score_edge_cases": 18,
+      "score_reasoning": 14,
+      "total": 80,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach."
+      ],
+      "follow_up": "How would your approach to \"Given an array of integers and a target sum, return indices of all uni...\" change if traffic or input size grew 100x?",
+      "feedback": "Expand your explanation with concrete steps, complexity/trade-off numbers, and why you chose this approach.",
+      "evaluated_at": "2026-12-04T17:11:50.085Z"
+    },
+    {
+      "id": "c6185684-17b1-490a-a1fa-a754efc2b7f3",
+      "session_id": "53918ada-90fc-473b-b20c-4642346ffc96",
+      "question_id": null,
+      "question_text": "Implement an LRU Cache with O(1) average time complexity for both get(key) and put(key, value) operations.",
+      "question_category": "DSA",
+      "question_difficulty": "Medium",
+      "user_answer": "I would combine a hash map for O(1) key lookup with a doubly linked list to maintain access order. On get, move the node to the head; on put, update or insert at the head and evict the tail if capacity is exceeded, handling capacity <= 0 and duplicate keys.",
+      "score_correctness": 33,
+      "score_clarity": 23,
+      "score_edge_cases": 19,
+      "score_reasoning": 14,
+      "total": 89,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready."
+      ],
+      "follow_up": null,
+      "feedback": "Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready.",
+      "evaluated_at": "2026-12-04T17:12:07.309Z"
+    },
+    {
+      "id": "fe58b6df-8dc1-47c9-835d-f96b2e173e8c",
+      "session_id": "53918ada-90fc-473b-b20c-4642346ffc96",
+      "question_id": null,
+      "question_text": "Design a scalable Backend service at Google (e.g., distributed rate limiter or URL shortener) handling 100k+ requests/sec.",
+      "question_category": "System Design",
+      "question_difficulty": "Medium",
+      "user_answer": "For a distributed rate limiter at 100k+ RPS, I would use an API gateway tier with Redis clusters using token bucket or sliding window log via atomic Lua scripts. We shard by client key, add local in-memory caching with periodic sync for ultra-low latency (<2ms), and fail open on Redis timeouts to protect availability.",
+      "score_correctness": 30,
+      "score_clarity": 20,
+      "score_edge_cases": 19,
+      "score_reasoning": 10,
+      "total": 79,
+      "strength": "You addressed the core question directly with a concise initial answer.",
+      "improvements": [
+        "Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready."
+      ],
+      "follow_up": "How would your approach to \"Design a scalable Backend service at Google (e.g., distributed rate li...\" change if traffic or input size grew 100x?",
+      "feedback": "Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready.",
+      "evaluated_at": "2026-12-04T17:12:20.704Z"
+    },
+    {
+      "id": "476acc12-072f-458e-86d7-7a964b30086c",
+      "session_id": "53918ada-90fc-473b-b20c-4642346ffc96",
+      "question_id": null,
+      "question_text": "How would you design a real-time notification and activity feed pipeline for a Backend platform at Google?",
+      "question_category": "System Design",
+      "question_difficulty": "Hard",
+      "user_answer": "I would use an event-driven architecture with Kafka for ingestion, partitioned by user ID. A fan-out service writes to Redis-backed activity timelines (hybrid push for normal users, pull for high-fanout celebrities) and pushes real-time notifications via WebSockets/SSE with at-least-once delivery and idempotency keys.",
+      "score_correctness": 27,
+      "score_clarity": 18,
+      "score_edge_cases": 11,
+      "score_reasoning": 10,
+      "total": 66,
+      "strength": "You addressed the core question directly with a concise initial answer.",
+      "improvements": [
+        "Explicitly call out edge cases (e.g., empty inputs, failures, or scale limits) for this System Design question.",
+        "Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready."
+      ],
+      "follow_up": "How would your approach to \"How would you design a real-time notification and activity feed pipeli...\" change if traffic or input size grew 100x?",
+      "feedback": "Explicitly call out edge cases (e.g., empty inputs, failures, or scale limits) for this System Design question. | Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready.",
+      "evaluated_at": "2026-12-04T17:12:34.115Z"
+    },
+    {
+      "id": "a18e2712-d40e-45b8-8bf8-aeece07e974b",
+      "session_id": "53918ada-90fc-473b-b20c-4642346ffc96",
+      "question_id": null,
+      "question_text": "Tell me about a time you disagreed with a technical decision on your team. How did you resolve it?",
+      "question_category": "Behavioral",
+      "question_difficulty": "Medium",
+      "user_answer": "In a previous project, a teammate wanted to migrate a critical service to a new NoSQL store before launch. I organized a short design review with latency and consistency benchmarks comparing PostgreSQL partitioning vs NoSQL. The data showed Postgres met our 99.9th percentile SLA with lower migration risk, so we aligned on keeping Postgres and deferred NoSQL, shipping on time with zero incidents.",
+      "score_correctness": 32,
+      "score_clarity": 21,
+      "score_edge_cases": 12,
+      "score_reasoning": 10,
+      "total": 75,
+      "strength": "You addressed the core question directly with a concise initial answer.",
+      "improvements": [
+        "Explicitly call out edge cases (e.g., empty inputs, failures, or scale limits) for this Behavioral question.",
+        "Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready."
+      ],
+      "follow_up": "How would your approach to \"Tell me about a time you disagreed with a technical decision on your t...\" change if traffic or input size grew 100x?",
+      "feedback": "Explicitly call out edge cases (e.g., empty inputs, failures, or scale limits) for this Behavioral question. | Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready.",
+      "evaluated_at": "2026-12-04T17:12:46.396Z"
+    },
+    {
+      "id": "40d6a273-3664-4cee-8f46-2445fba89067",
+      "session_id": "53918ada-90fc-473b-b20c-4642346ffc96",
+      "question_id": null,
+      "question_text": "Write a SQL query to identify users who placed orders in at least 3 consecutive months.",
+      "question_category": "SQL",
+      "question_difficulty": "Medium",
+      "user_answer": "First, deduplicate user orders per month using DATE_TRUNC('month', order_date) and DISTINCT. Then use DENSE_RANK() OVER (PARTITION BY user_id ORDER BY order_month) and subtract the rank in months from order_month to create a grouping key (gaps-and-islands). Group by user_id and the key, and filter HAVING COUNT(*) >= 3, handling year boundaries cleanly.",
+      "score_correctness": 33,
+      "score_clarity": 23,
+      "score_edge_cases": 19,
+      "score_reasoning": 14,
+      "total": 89,
+      "strength": "You communicated a structured approach and addressed the core prompt clearly.",
+      "improvements": [
+        "Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready."
+      ],
+      "follow_up": null,
+      "feedback": "Quantify key trade-offs (latency, memory, or operational complexity) to make your answer interview-ready.",
+      "evaluated_at": "2026-12-04T17:13:01.373Z"
+    }
+  ],
+  "questions": [
+    {
+      "id": "11111111-1111-4111-8111-111111111101",
+      "text": "Given an array of integers, find all pairs that sum to a target value. What is the optimal time and space complexity?",
+      "category": "DSA",
+      "difficulty": "Easy",
+      "target_role": [
+        "SDE",
+        "SDE-2"
+      ],
+      "company_tags": [
+        "Google",
+        "Amazon"
+      ],
+      "source": "manual",
+      "scraped_at": "2026-12-04T16:42:24.051Z",
+      "freshness_score": 95,
+      "is_active": true,
+      "flag_count": 0,
+      "hint": "Consider trading O(n) extra space for O(n) lookup time with a hash set."
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111102",
+      "text": "Design a URL shortener like bit.ly. Walk through the entire system architecture including storage, caching, and analytics.",
+      "category": "System Design",
+      "difficulty": "Medium",
+      "target_role": [
+        "SDE-2",
+        "SDE"
+      ],
+      "company_tags": [
+        "Meta",
+        "Stripe"
+      ],
+      "source": "reddit",
+      "scraped_at": "2026-12-04T16:42:24.052Z",
+      "freshness_score": 94,
+      "is_active": true,
+      "flag_count": 0,
+      "hint": "Think about base62 encoding, read-to-write ratio, and cache eviction."
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111103",
+      "text": "Tell me about a time you disagreed with a technical decision your team made. How did you handle it?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "target_role": [
+        "SDE",
+        "SDE-2",
+        "PM"
+      ],
+      "company_tags": [
+        "Amazon",
+        "Google"
+      ],
+      "source": "glassdoor",
+      "scraped_at": "2026-12-04T16:42:24.053Z",
+      "freshness_score": 92,
+      "is_active": true,
+      "flag_count": 0,
+      "hint": "Use the STAR framework and emphasize data-driven alignment and outcome."
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111104",
+      "text": "Implement an LRU cache with O(1) get and put operations.",
+      "category": "DSA",
+      "difficulty": "Medium",
+      "target_role": [
+        "SDE",
+        "SDE-2"
+      ],
+      "company_tags": [
+        "Google",
+        "Meta",
+        "Amazon"
+      ],
+      "source": "reddit",
+      "scraped_at": "2026-12-04T16:42:24.053Z",
+      "freshness_score": 96,
+      "is_active": true,
+      "flag_count": 0,
+      "hint": "Combine a hash map for O(1) lookup with a doubly linked list for O(1) eviction."
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111105",
+      "text": "Design a distributed rate limiter that can handle 1 million requests per second across multiple data centers.",
+      "category": "System Design",
+      "difficulty": "Hard",
+      "target_role": [
+        "SDE-2"
+      ],
+      "company_tags": [
+        "Stripe",
+        "Uber"
+      ],
+      "source": "blind",
+      "scraped_at": "2026-12-04T16:42:24.053Z",
+      "freshness_score": 91,
+      "is_active": true,
+      "flag_count": 0,
+      "hint": "Compare token bucket vs sliding window log and discuss Redis atomicity."
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111106",
+      "text": "Write SQL to find the top 3 products by revenue for each region, where revenue is calculated from an orders table.",
+      "category": "SQL",
+      "difficulty": "Medium",
+      "target_role": [
+        "DS",
+        "SDE"
+      ],
+      "company_tags": [
+        "Amazon",
+        "Stripe"
+      ],
+      "source": "manual",
+      "scraped_at": "2026-12-04T16:42:24.053Z",
+      "freshness_score": 90,
+      "is_active": true,
+      "flag_count": 0,
+      "hint": "Use a CTE with SUM() GROUP BY followed by DENSE_RANK() OVER (PARTITION BY region ...)."
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111107",
+      "text": "How would you prioritize a backlog with competing requests from 3 different enterprise customers?",
+      "category": "Product",
+      "difficulty": "Medium",
+      "target_role": [
+        "PM"
+      ],
+      "company_tags": [
+        "Airbnb",
+        "Stripe"
+      ],
+      "source": "glassdoor",
+      "scraped_at": "2026-12-04T16:42:24.053Z",
+      "freshness_score": 89,
+      "is_active": true,
+      "flag_count": 0,
+      "hint": "Frame around RICE/impact vs effort, strategic alignment, and platform reusability."
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111108",
+      "text": "How would you design an ML pipeline to detect fraudulent transactions in real time with < 50ms p99 latency?",
+      "category": "ML",
+      "difficulty": "Hard",
+      "target_role": [
+        "DS",
+        "SDE-2"
+      ],
+      "company_tags": [
+        "Stripe",
+        "OpenAI"
+      ],
+      "source": "reddit",
+      "scraped_at": "2026-12-04T16:42:24.053Z",
+      "freshness_score": 93,
+      "is_active": true,
+      "flag_count": 0,
+      "hint": "Separate online feature store lookups from async model retraining and threshold tuning."
+    }
+  ],
+  "tokens": {
+    "local_3fa1e897-e5c1-4a27-9608-d42522b9551f": "00000000-0000-4000-8000-000000000001",
+    "local_5d138526-bd84-405f-beb1-2c51dc8eb9a2": "00000000-0000-4000-8000-000000000001",
+    "local_15e1b784-afc7-4640-a641-90393d5055aa": "eaac798e-15d6-42e2-aee1-9ba96be7a46d",
+    "local_f3a02bf1-019e-4e38-81f0-d0fcc247aa84": "eaac798e-15d6-42e2-aee1-9ba96be7a46d"
+  }
+}

@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  body {
+    @apply bg-radar-bg text-slate-100 font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 110% 110%, rgba(59,130,246,0.06) 0%, transparent 60%),
+      linear-gradient(180deg, #06090f 0%, #080c16 100%);
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(59,130,246,0.25); border-radius: 4px; }
+
+  h1, h2, h3 { @apply font-display; }
+}
+
+@layer components {
+  .card {
+    @apply bg-radar-card border border-radar-border rounded-xl p-5;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-200 cursor-pointer hover:border-radar-primary/30;
+  }
+
+  .btn-primary {
+    @apply bg-radar-primary text-white font-semibold px-5 py-2.5 rounded-lg
+           transition-all duration-150 hover:bg-blue-500 active:scale-95
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-radar-primary border border-radar-border font-semibold px-5 py-2.5 rounded-lg
+           transition-all duration-150 hover:bg-radar-primary/10 active:scale-95;
+  }
+
+  .btn-danger {
+    @apply bg-radar-red/10 text-radar-red border border-radar-red/30 font-semibold px-5 py-2.5 rounded-lg
+           transition-all duration-150 hover:bg-radar-red/20 active:scale-95;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+
+  .input {
+    @apply w-full bg-radar-surface border border-radar-border rounded-lg px-4 py-3
+           text-slate-100 placeholder:text-radar-muted outline-none
+           focus:border-radar-primary/50 focus:ring-1 focus:ring-radar-primary/20
+           transition-all duration-150;
+  }
+
+  .tag-dsa      { @apply badge bg-violet-500/15 text-violet-300 border border-violet-500/20; }
+  .tag-system   { @apply badge bg-teal-500/15 text-teal-300 border border-teal-500/20; }
+  .tag-behav    { @apply badge bg-orange-500/15 text-orange-300 border border-orange-500/20; }
+  .tag-sql      { @apply badge bg-amber-500/15 text-amber-300 border border-amber-500/20; }
+  .tag-product  { @apply badge bg-pink-500/15 text-pink-300 border border-pink-500/20; }
+  .tag-ml       { @apply badge bg-cyan-500/15 text-cyan-300 border border-cyan-500/20; }
+
+  .animate-in   { animation: fadeIn 0.45s ease both; }
+  .animate-in-1 { animation: fadeIn 0.45s 0.1s ease both; }
+  .animate-in-2 { animation: fadeIn 0.45s 0.2s ease both; }
+  .animate-in-3 { animation: fadeIn 0.45s 0.3s ease both; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scoreBar {
+  from { width: 0; }
+  to   { width: var(--target-w); }
+}
+
+.score-bar {
+  animation: scoreBar 1.2s cubic-bezier(.4,0,.2,1) forwards;
+  width: var(--target-w);
+}
+
+/* Radar background decoration */
+.radar-bg::before {
+  content: '';
+  position: fixed;
+  bottom: -20%;
+  right: -10%;
+  width: 700px;
+  height: 700px;
+  border-radius: 50%;
+  border: 1px solid rgba(59,130,246,0.06);
+  pointer-events: none;
+  z-index: 0;
+}

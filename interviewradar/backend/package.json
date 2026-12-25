@@ -1,0 +1,33 @@
+{
+  "name": "interviewradar-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev":    "nodemon --watch src --watch workers src/index.js",
+    "start":  "node src/index.js",
+    "worker": "node workers/index.js",
+    "lint":   "eslint src workers --ext .js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk":   "^0.24.3",
+    "@aws-sdk/client-s3":  "^3.590.0",
+    "@aws-sdk/s3-request-presigner": "^3.590.0",
+    "@supabase/supabase-js": "^2.43.4",
+    "@upstash/redis":      "^1.31.3",
+    "bullmq":              "^5.8.1",
+    "cors":                "^2.8.5",
+    "dotenv":              "^16.4.5",
+    "express":             "^4.19.2",
+    "express-rate-limit":  "^7.3.1",
+    "helmet":              "^7.1.0",
+    "morgan":              "^1.10.0",
+    "puppeteer":           "^22.11.0",
+    "uuid":                "^9.0.1",
+    "zod":                 "^3.23.8"
+  },
+  "devDependencies": {
+    "eslint":  "^8.57.0",
+    "nodemon": "^3.1.3"
+  }
+}
